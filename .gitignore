@@ -1,0 +1,11 @@
+# OS noise
+.DS_Store
+
+# Editor scratch
+*.swp
+.vscode/
+.idea/
+
+# Test artifacts
+/tmp/claude-prod-*.log
+/tmp/claude-prod-blessing
